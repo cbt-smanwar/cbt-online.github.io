@@ -1,7 +1,7 @@
 {
   "name": "CBT SMANWAR",
   "short_name": "CBT",
-  "start_url": "/",
+  "start_url": "https://cbt-smanwar.github.io/cbt-online.github.io/",
   "display": "standalone",
   "background_color": "#f5f5f5",
   "theme_color": "#5D3A9B",
@@ -17,4 +17,5 @@
       "type": "image/png"
     }
   ]
+
 }
